@@ -35,3 +35,6 @@ ENV/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Resume / personal text files
+resume_summary.txt
