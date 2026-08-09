@@ -1,0 +1,41 @@
+================================================================================
+PROFESSIONAL RESUME SUMMARY — RAINFALL PREDICTION FROM CLOUD IMAGES
+================================================================================
+
+PROJECT TITLE:
+Rainfall Prediction from Cloud Images using Deep Learning (CNN)
+
+TECHNOLOGY STACK:
+Python, PyTorch, Computer Vision (CNN), Streamlit, NumPy, Scikit-Learn, PIL, Git
+
+GITHUB REPOSITORY:
+https://github.com/vkvijay314/cloud-rainfall-predictor
+
+--------------------------------------------------------------------------------
+OPTION 1: DETAILED BULLET POINTS (FOR RESUME PROJECTS / EXPERIENCE SECTION)
+--------------------------------------------------------------------------------
+- Engineered an end-to-end Deep Learning pipeline to classify cloud photographs into 5 distinct categories (No Rain, Light, Moderate, Heavy Rainfall, and Non-Cloud filtering).
+- Designed a custom 4-block Convolutional Neural Network (CNN) in PyTorch incorporating Batch Normalization, Adaptive Average Pooling, and Dropout layers (p=0.5), achieving robust multi-class classification and mitigating overfitting.
+- Developed an interactive Web UI using Streamlit, enabling real-time image uploads, dynamic probability visualization, and automated weather advisory reports.
+- Implemented data preprocessing & augmentation pipelines (random rotation, flipping, color jittering) to normalize inputs and maximize model generalizability across diverse atmospheric conditions.
+- Evaluated model performance using Precision, Recall, F1-Score, and Confusion Matrices to ensure accurate prediction of high-impact weather events.
+
+--------------------------------------------------------------------------------
+OPTION 2: CONCISE BULLET POINTS (FOR COMPACT / 1-PAGE RESUMES)
+--------------------------------------------------------------------------------
+- Built a PyTorch CNN model to predict 4 levels of rainfall intensity and filter non-cloud images from visual inputs.
+- Designed a custom multi-layer CNN architecture with Batch Normalization & Dropout to optimize feature extraction.
+- Developed a Streamlit web app for real-time cloud image inference and interactive rainfall probability reports.
+- Built automated data augmentation pipelines to enhance model robustness across varied weather conditions.
+
+--------------------------------------------------------------------------------
+OPTION 3: PARAGRAPH SUMMARY (FOR PORTFOLIO / COVER LETTER / LINKEDIN)
+--------------------------------------------------------------------------------
+Cloud Image-Based Rainfall Predictor: Engineered a computer vision application in PyTorch that automates visual cloud classification into 5 distinct rainfall intensity levels. Built a 4-block Convolutional Neural Network (CNN) featuring Batch Normalization, Adaptive Pooling, and Dropout for robust feature extraction. Integrated a Streamlit web app allowing users to upload sky images and receive real-time rainfall probabilities alongside actionable weather advisories.
+
+--------------------------------------------------------------------------------
+TECHNICAL SKILLS TAGS
+--------------------------------------------------------------------------------
+- Machine Learning & AI: Computer Vision, Deep Learning, Convolutional Neural Networks (CNN), Feature Extraction, Multi-class Classification.
+- Frameworks & Libraries: PyTorch, Torchvision, Streamlit, Scikit-Learn, NumPy, PIL, Matplotlib.
+- Tools & Version Control: Git, GitHub, VS Code, Python 3.x.
